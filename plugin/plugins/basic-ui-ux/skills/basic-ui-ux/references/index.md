@@ -367,7 +367,7 @@
   - 자이가르닉 효과 / Zeigarnik effect
 ## SAMPLE — 바로 쓰는 조합
 
-- **SAMPLE (Samples)** → `references/sample-sample.md` — 사내 업무용 웹앱에 가볍게 붙여 쓸 수 있는 작은 UI·UX 조합이에요. 프롬프트 하나로 바로 만들 수 있어요.
+- **SAMPLE (Samples)** → `references/sample-sample.md` — 업무용 웹앱에 가볍게 붙여 쓸 수 있는 작은 UI·UX 조합이에요. 프롬프트 하나로 바로 만들 수 있어요.
   - 승인 요청 카드 / Approval request card
   - 상태 필터 목록 / Filterable list
   - 일괄 선택 액션 바 / Bulk action bar

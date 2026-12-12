@@ -11,6 +11,13 @@
 - **REFERENCE** · 디자인 참고 사이트
 - **Skill.md** · Claude 스킬 `basic-ui-ux` (이미 만든 화면을 "예쁘게 만들어줘" 한마디로 다듬어요)
 
+## Claude Code 플러그인 설치
+
+```text
+/plugin marketplace add always-august/neatly-web
+/plugin install basic-ui-ux@yeppeuge
+```
+
 ## 로컬에서 보기
 
 ```bash

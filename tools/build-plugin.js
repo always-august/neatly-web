@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* 사이트 데이터(data/*.js, app.js의 SIDES·META)로 Claude Code 사내 플러그인의 references를 다시 만든다.
+/* 사이트 데이터(data/*.js, app.js의 SIDES·META)로 Claude Code 플러그인의 references를 다시 만든다.
    사용: node tools/build-plugin.js
    결과: plugin/plugins/basic-ui-ux/skills/basic-ui-ux/references/*.md (SKILL.md, 매니페스트는 손으로 관리) */
 const fs = require('fs');

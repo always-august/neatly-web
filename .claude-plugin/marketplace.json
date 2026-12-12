@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "basic-ui-ux",
-      "source": "./plugins/basic-ui-ux",
+      "source": "./plugin/plugins/basic-ui-ux",
       "description": "UI UX 가이드 '예쁘게만들어줘'의 패턴 317개로 모호한 화면 요청을 패턴 이름과 구현 기준으로 바꿔요.",
       "version": "0.1.0",
       "category": "design"

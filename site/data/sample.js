@@ -1,4 +1,4 @@
-/* 샘플: 사내 업무용 웹앱에 가볍게 붙여 쓰는 UI·UX 조합 */
+/* 샘플: 업무용 웹앱에 가볍게 붙여 쓰는 UI·UX 조합 */
 (function () {
   const BASE = `
     & .bx{background:#fff;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.06);padding:12px;width:232px;position:relative;overflow:hidden}
@@ -594,12 +594,12 @@
     {
       ko: '링크 복사', en: 'Copy link field', hint: 'click',
       desc: '공유할 주소를 읽기 전용 칸에 보여주고 버튼 하나로 복사해요. 요청서나 문서 링크를 동료에게 보낼 때 써요.',
-      prompt: '공유 모달 안에 링크 복사 칸을 만들어줘. 읽기 전용 입력칸(높이 40px, 회색 배경)에 주소를 한 줄로 보여주고 길면 앞쪽만 말줄임해줘. 오른쪽 "복사" 버튼을 누르면 클립보드에 복사하고, 버튼이 초록 배경 "복사됨 ✓"으로 1.5초 바뀐 뒤 돌아오게 해줘. 복사에 실패하면 입력칸 글자를 전체 선택해 직접 복사할 수 있게 해줘. 아래에 "링크가 있는 사내 구성원만 볼 수 있어요" 안내를 작게 넣어줘.',
+      prompt: '공유 모달 안에 링크 복사 칸을 만들어줘. 읽기 전용 입력칸(높이 40px, 회색 배경)에 주소를 한 줄로 보여주고 길면 앞쪽만 말줄임해줘. 오른쪽 "복사" 버튼을 누르면 클립보드에 복사하고, 버튼이 초록 배경 "복사됨 ✓"으로 1.5초 바뀐 뒤 돌아오게 해줘. 복사에 실패하면 입력칸 글자를 전체 선택해 직접 복사할 수 있게 해줘. 아래에 "링크가 있는 팀원만 볼 수 있어요" 안내를 작게 넣어줘.',
       html: `<div class="bx">
         <p class="hd">요청서 공유</p>
         <p class="s">아래 링크를 동료에게 보내 주세요</p>
         <div class="cp"><input readonly value="haru.shop/req/2041" aria-label="공유 링크"><button class="btn dark go">복사</button></div>
-        <p class="s nt">🔒 링크가 있는 사내 구성원만 볼 수 있어요</p>
+        <p class="s nt">🔒 링크가 있는 팀원만 볼 수 있어요</p>
       </div>`,
       css: S(14, `
         & .hd{margin:0;font-size:13px;font-weight:800}

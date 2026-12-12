@@ -66,7 +66,7 @@
       ['psychology', '편향과 심리 유도', 'Cognitive biases', '사람의 판단은 생각보다 예측 가능해요. 알고 쓰되, 속이지는 마세요.'],
     ]},
     { side: 'sample', group: 'SAMPLE', cats: [
-      ['sample', 'SAMPLE', 'Samples', '사내 업무용 웹앱에 가볍게 붙여 쓸 수 있는 작은 UI·UX 조합이에요. 프롬프트 하나로 바로 만들 수 있어요.'],
+      ['sample', 'SAMPLE', 'Samples', '업무용 웹앱에 가볍게 붙여 쓸 수 있는 작은 UI·UX 조합이에요. 프롬프트 하나로 바로 만들 수 있어요.'],
     ]},
   ];
 
@@ -246,7 +246,7 @@
           <div class="hero-cta">
             <a class="cta-btn btn-key" href="#/ui">시작하기</a>
           </div>
-          <p class="hero-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>본 가이드는 업무에 필요한 웹앱을 AI로 만들 때 참고하는 가이드예요.<br>실제 고객향 화면과 경험은 PO, PD와 논의해 주세요.</span></p>
+          <p class="hero-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>본 가이드는 업무에 필요한 웹앱을 AI로 만들 때 참고하는 가이드예요.<br>프로젝트에 디자인 시스템이 있다면 그 기준을 먼저 따라 주세요.</span></p>
         </div>
         <div class="hv" aria-hidden="true">
           <div class="hv-win">
@@ -444,29 +444,29 @@
               <p>스킬 파일을 내려받아 압축을 풀고, <code>basic-ui-ux</code> 폴더를 아래 위치에 넣어요. 새 세션부터 바로 써요.</p>
               <a class="cta-btn btn-key sk-dl" href="assets/basic-ui-ux-skill.zip" download="basic-ui-ux-skill.zip">스킬 zip 내려받기</a>
               ${code('~/.claude/skills/basic-ui-ux/', '설치 경로')}</div></div>
-            <div class="sk-step sk-soon"><div><h3><span class="sk-n">B</span>Claude Code · 사내 플러그인<span class="sk-badge">준비 중</span></h3>
-              <p>플러그인으로 설치하면 명령 한 줄로 최신 패턴을 받고, 패턴만 바로 뽑아 주는 명령도 함께 쓸 수 있어요.</p>
-              <p class="sk-muted">지금은 A 방법으로 설치해 주세요. 준비되면 여기에 설치 방법을 안내할게요.</p></div></div>
+            <div class="sk-step"><div><h3><span class="sk-n">B</span>Claude Code · 플러그인</h3>
+              <p>플러그인으로 설치하면 업데이트를 명령 한 줄로 받고, 패턴만 바로 뽑아 주는 명령도 함께 쓸 수 있어요. Claude Code에서 아래 두 줄을 차례로 실행해요.</p>
+              ${code('/plugin marketplace add always-august/neatly-web\n/plugin install basic-ui-ux@yeppeuge', '설치 명령')}</div></div>
             <div class="sk-step"><div><h3><span class="sk-n">C</span>claude.ai</h3>
               <p>설정 → 기능(Capabilities) → 스킬에서 내려받은 zip을 그대로 올려요.</p></div></div>
           </div>`;
       if (sub === 'usage') content = `<div class="sk-use">
             <div><h3>그냥 요청하기</h3><p>화면을 만들거나 고쳐 달라고 하면 스킬이 알아서 켜져요. 모호하게 말해도 괜찮아요.</p>
               ${code('그 왜 옆에서 스르륵 나오는 메뉴 넣어줘', '예시 요청')}</div>
-            <div class="sk-soon"><h3>명령으로 패턴만 받기<span class="sk-badge">준비 중</span></h3><p>코드 없이 패턴 후보와 바로 붙여 넣을 프롬프트만 받는 명령이에요. 사내 플러그인이 준비되면 쓸 수 있어요.</p>
-              <p class="sk-muted">지금은 "코드는 쓰지 말고 이름이랑 만드는 법만 알려줘"라고 덧붙여 요청하면 같은 결과를 받아요.</p></div>
+            <div><h3>명령으로 패턴만 받기</h3><p>코드 없이 패턴 후보와 바로 붙여 넣을 프롬프트만 받는 명령이에요. 플러그인(B)으로 설치하면 쓸 수 있어요.</p>
+              ${code('/basic-ui-ux:pattern 목록에서 여러 개 골라서 한 번에 지우고 싶어', '예시 명령')}
+              <p class="sk-muted">zip으로 설치했다면 "코드는 쓰지 말고 이름이랑 만드는 법만 알려줘"라고 덧붙여 요청하면 같은 결과를 받아요.</p></div>
             <div><h3>이름 물어보기</h3><p>헷갈리는 UI의 이름과 차이를 물어봐요.</p>
               ${code('칩이랑 태그 차이가 뭐야?', '예시 질문')}</div>
           </div>`;
       if (sub === 'about') content = `<table class="sk-tb"><tbody>
             <tr><th>스킬 <code>basic-ui-ux</code></th><td>작업 순서, 모호한 말 → 패턴 표, 기본 디자인 기준(하늘색 키 컬러, Pretendard)</td></tr>
             <tr><th>패턴 상세</th><td>UI ${sideCount('ui')} · UX ${sideCount('ux')} · SAMPLE ${sideCount('sample')}, 이 사이트와 같은 설명과 구현 프롬프트</td></tr>
-            <tr><th>사내 플러그인</th><td><span class="sk-badge">준비 중</span> 명령 한 줄 설치, 자동 업데이트, 패턴만 뽑아 주는 명령</td></tr>
+            <tr><th>플러그인</th><td>명령 한 줄 설치와 업데이트, 패턴만 뽑아 주는 명령 <code>/basic-ui-ux:pattern</code></td></tr>
           </tbody></table>
           <h2 class="sk-h2">알아 두세요</h2>
           <ul class="sk-list">
-            <li>사내 업무용 웹앱을 위한 가이드예요. 실제 고객향 화면과 경험은 PO, PD와 논의해 주세요.</li>
-            <li>프로젝트에 디자인 시스템이 있으면 그쪽이 먼저예요. 스킬의 색·글꼴 기준은 없을 때만 써요.</li>
+                        <li>프로젝트에 디자인 시스템이 있으면 그쪽이 먼저예요. 스킬의 색·글꼴 기준은 없을 때만 써요.</li>
             <li>사이트에 패턴이 추가되면 스킬도 같이 갱신돼요. 새 버전이 나오면 스킬 zip을 다시 내려받아 설치해 주세요.</li>
           </ul>`;
       if (sub === 'md') content = code(window.SKILL_MD || '', 'SKILL.md');
