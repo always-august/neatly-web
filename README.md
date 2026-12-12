@@ -2,6 +2,8 @@
 
 # 예쁘게만들어줘 — UI UX 가이드
 
+**사이트: https://always-august.github.io/neatly-web/**
+
 바이브코딩으로 웹앱을 만들 때 참고하는 UI·UX 패턴 사전이에요.
 "예쁘게 만들어줘" 대신 화면 요소의 이름을 알면 AI가 한 번에 알아들어요. 패턴 317개를 직접 눌러 체험하고, 바이브코딩 툴에 붙여 넣을 프롬프트를 복사할 수 있어요.
 
@@ -39,6 +41,7 @@ tools/
   build-plugin.js  패턴 데이터 → 스킬 references, 사이트 스킬 zip 생성
 plugin/          Claude Code 플러그인 소스
 build.mjs        site/ → dist/ 복사
+tools/deploy-pages.sh  dist/ → gh-pages 브랜치 (GitHub Pages)
 ```
 
 ## 자주 쓰는 명령
@@ -48,6 +51,7 @@ npm run build        # dist/ 생성
 npm run dev          # dist/ 를 만들고 http://localhost:5174 로 띄움
 npm run check        # 패턴 데이터 규칙 검사
 npm run build:skill  # 스킬 references, 스킬 zip, SKILL.md 미리보기를 다시 만듦
+npm run deploy:pages # dist/ 를 gh-pages 브랜치로 올려 GitHub Pages 에 반영
 ```
 
 ## 라이선스

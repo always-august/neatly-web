@@ -1,5 +1,5 @@
 // 정적 사이트 빌드: site/ 를 그대로 dist/ 로 복사한다. (번들러 없음)
-// Dockerfile 이 `pnpm run build` 뒤 /app/dist 를 caddy 의 /srv 로 옮긴다.
+// GitHub Pages 배포는 tools/deploy-pages.sh 가 dist/ 를 gh-pages 브랜치로 올린다.
 import { cpSync, rmSync, existsSync, readFileSync } from 'node:fs';
 
 rmSync('dist', { recursive: true, force: true });
