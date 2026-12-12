@@ -1,0 +1,384 @@
+# 패턴 색인
+
+사이트 "예쁘게만들어줘(UI UX 가이드)"의 전체 패턴 목록이에요. 이름으로 찾고, 상세(설명·프롬프트)는 오른쪽 파일에서 읽어요.
+
+총 317개 패턴.
+
+형식: 카테고리 → 파일, 그 아래 `한글 이름 / English name` 목록. 설명과 구현 프롬프트는 카테고리 파일에 있어요.
+
+## UI — 눈에 보이는 것
+
+
+### 스타일과 배치
+
+- **디자인 스타일 (Design styles)** → `references/ui-style.md` — 같은 버튼도 스타일에 따라 전혀 다른 옷을 입어요.
+  - 플랫 / Flat design
+  - 스큐어모피즘 / Skeuomorphism
+  - 뉴모피즘 / Neumorphism
+  - 글래스모피즘 / Glassmorphism
+  - 머티리얼 / Material Design
+  - 브루탈리즘 / Brutalism
+  - 벤토 그리드 / Bento grid style
+  - 다크 모드 / Dark mode
+  - 리퀴드 글래스 / Liquid glass
+  - Y2K / Y2K aesthetic
+  - 미니멀 / Minimal design
+- **화면 배치 (Layouts)** → `references/ui-layout.md` — 무엇을 어디에 놓을지가 디자인의 첫 결정이에요.
+  - 히어로 / Hero section
+  - 벤토 그리드 / Bento grid
+  - 스플릿 / Split screen
+  - 카드 그리드 / Card grid
+  - 사이드바 레이아웃 / Sidebar layout
+  - 매거진 / Magazine layout
+  - 대시보드 / Dashboard
+  - Z 패턴 / Z-pattern layout
+  - 풀블리드 / Full-bleed
+- **간격 이름 (Spacing)** → `references/ui-spacing.md` — 여백에도 이름이 있어요. 이름을 알면 "좀 띄워줘" 대신 정확히 말할 수 있어요.
+  - 패딩 / Padding
+  - 마진 / Margin
+  - 거터 / Gutter
+  - 줄 간격 / Line height
+  - 자간 / Letter spacing
+  - 섹션 간격 / Section spacing
+  - 컨테이너 폭 / Container width
+  - 세이프 에어리어 / Safe area
+  - 터치 영역 / Touch target
+
+### 컴포넌트
+
+- **카드 모양 (Cards)** → `references/ui-cards.md` — 모양은 달라도 모두 카드예요. 정보를 한 덩어리로 묶어 보여줘요.
+  - 상품 카드 / Product card
+  - 리스트 카드 / List card
+  - 오버레이 카드 / Overlay card
+  - 가로 스크롤 카드 / Horizontal scroll cards
+  - 펼침 카드 / Expandable card
+  - 스와이프 카드 / Swipe cards
+  - 뒤집는 카드 / Flip card
+  - 숫자 카드 / Stat card
+  - 선택 카드 / Selectable card
+- **목록 (Lists)** → `references/ui-list.md` — 같은 데이터도 보여주는 방법에 따라 읽히는 방식이 달라져요.
+  - 리스트 / List
+  - 그리드 / Grid
+  - 카드 목록 / Card list
+  - 캐러셀 / Carousel
+  - 테이블 / Table
+  - 타임라인 / Timeline
+  - 아코디언 / Accordion
+  - 메이슨리 / Masonry
+  - 무한 스크롤 / Infinite scroll
+- **메뉴 아이콘 (Menu icons)** → `references/ui-menu-icons.md` — 줄 세 개, 점 세 개에도 각각 이름과 쓰임이 있어요.
+  - 햄버거 / Hamburger menu
+  - 케밥 / Kebab menu
+  - 미트볼 / Meatballs menu
+  - 와플 / Waffle menu
+  - 벤토 / Bento menu
+  - 도너 / Döner menu
+  - 베지 버거 / Veggie burger menu
+  - 계단 / Stairs menu
+  - 슬라이더 / Sliders (filter) icon
+- **버튼 상태 (Button states)** → `references/ui-button-states.md` — 버튼 하나에도 상황마다 다른 표정이 필요해요.
+  - 기본 / Default
+  - 호버 / Hover
+  - 눌림 / Pressed / Active
+  - 포커스 / Focus
+  - 비활성 / Disabled
+  - 로딩 / Loading
+  - 성공과 오류 / Success & Error
+  - 선택됨 / Selected
+- **입력폼 (Form controls)** → `references/ui-form.md` — 입력받을 값에 맞는 도구를 고르면 실수가 줄어요.
+  - 텍스트 필드 / Text field
+  - 셀렉트 / Select
+  - 세그먼트 / Segmented control
+  - 스위치 / Switch
+  - 체크박스 / Checkbox
+  - 라디오 / Radio
+  - 슬라이더 / Slider
+  - 수량 스테퍼 / Quantity stepper
+  - 날짜 선택 / Date field
+- **날짜 선택 (Date pickers)** → `references/ui-date.md` — 날짜 하나 고르는 데도 상황에 맞는 방법이 따로 있어요.
+  - 캘린더 / Calendar
+  - 휠 피커 / Wheel picker
+  - 기간 선택 / Date range
+  - 빠른 선택 칩 / Quick date chips
+  - 시간 슬롯 / Time slots
+  - 월 선택 / Month picker
+  - 날짜 입력 / Masked date input
+  - 체크인 체크아웃 / Check-in / Check-out
+  - 반복 설정 / Recurrence
+- **평점 (Ratings)** → `references/ui-rating.md` — 별 다섯 개 말고도 마음을 숫자로 받는 방법은 많아요.
+  - 별점 / Star rating
+  - 반 별점 / Half-star rating
+  - NPS / Net Promoter Score
+  - 이모지 / Emoji rating
+  - 좋아요 싫어요 / Thumbs up / down
+  - 평점 슬라이더 / Rating slider
+  - 평점 요약 / Rating summary
+  - 평가 태그 / Review tags
+  - 평점 배지 / Rating badge
+- **알림 UI (Notices)** → `references/ui-notice.md` — 팝업, 배너, 리본처럼 소식을 알리는 모양에도 각각 이름이 있어요.
+  - 중앙 팝업 / Center popup
+  - 상단 띠배너 / Announcement bar
+  - 리본 배너 / Ribbon banner
+  - 알림 박스 / Inline alert
+  - 플로팅 배너 / Floating banner
+  - 알림 센터 / Notification center
+  - 푸시 알림 / Push notification
+  - 흐르는 공지 / Marquee ticker
+- **헷갈리는 UI (Look-alikes)** → `references/ui-confusing.md` — 닮았지만 쓰임이 다른 짝들이에요. 언제 무엇을 쓰는지 비교해 보세요.
+  - 라디오와 체크박스 / Radio vs Checkbox
+  - 칩과 태그 / Chip vs Tag
+  - 탭과 세그먼트 / Tabs vs Segmented control
+  - 스테퍼와 슬라이더 / Stepper vs Slider
+  - 셸과 카드 / Shell vs Card
+  - 텍스트와 아이콘 버튼 / Text button vs Icon button
+  - 스켈레톤과 스피너 / Skeleton vs Spinner
+  - 모달과 풀스크린 / Modal vs Full-screen sheet
+  - 핸들과 스크롤바 / Handle vs Scrollbar
+
+### 정보 표시
+
+- **인디케이터 (Indicators)** → `references/ui-indicator.md` — 지금 어디에 있고 얼마나 왔는지 알려주는 작은 표시예요.
+  - 프로그레스 바 / Progress bar
+  - 스텝 인디케이터 / Step indicator
+  - 페이지 인디케이터 / Page dots
+  - 스토리바 / Story bar
+  - 스크롤 진행 바 / Scroll progress bar
+  - 원형 진행률 / Circular progress
+  - 강도 표시기 / Password strength meter
+  - 탭 인디케이터 / Tab indicator
+  - 홈 인디케이터 / Home indicator
+- **숫자 그래프 (Charts)** → `references/ui-chart.md` — 숫자는 그림으로 바꾸면 한눈에 읽혀요.
+  - 막대 그래프 / Bar chart
+  - 선 그래프 / Line chart
+  - 도넛 차트 / Donut chart
+  - 스파크라인 / Sparkline
+  - 게이지 / Gauge
+  - 진행 링 / Progress ring
+  - 히트맵 / Heatmap
+  - KPI 카드 / KPI card
+  - 누적 막대 / Stacked bar
+- **지도 화면 (Map UI)** → `references/ui-map.md` — 지도 위 점 하나, 선 하나에도 이름이 있어요.
+  - 핀 / Map pin
+  - 클러스터 / Marker cluster
+  - 내 위치 점 / My location dot
+  - 경로선 / Route line
+  - 가격 마커 / Price marker
+  - 지도 시트 / Map bottom sheet
+  - 내 위치 버튼 / Locate me button
+  - 이 지역 재검색 / Search this area
+  - 반경 원 / Radius circle
+## UX — 쓰면서 겪는 것
+
+
+### 흐름과 구조
+
+- **화면 이동 (Navigation)** → `references/ux-navigation.md` — 사용자가 길을 잃지 않게 이동 경로를 만들어 주세요.
+  - 하단 탭바 / Bottom tab bar
+  - 상단 탭 / Top tabs
+  - 드로어 / Navigation drawer
+  - 브레드크럼 / Breadcrumb
+  - 고정 헤더 / Sticky header
+  - 플로팅 버튼 / Floating action button
+  - 페이지네이션 / Pagination
+  - 무한 스크롤 / Infinite scroll
+  - 뒤로 가기 / Back button
+- **로그인 방식 (Sign-in)** → `references/ux-login.md` — 비밀번호 말고도 들어오는 길은 많아요.
+  - 소셜 로그인 / Social login (SSO)
+  - 인증번호 칸 / OTP input
+  - 매직 링크 / Magic link
+  - 패스키 / Passkey
+  - 얼굴 인식 / Face ID
+  - 지문 / Fingerprint
+  - 간편 비밀번호 / PIN pad
+  - QR 로그인 / QR login
+  - 로그인 유지 / Keep me signed in
+- **공유 (Sharing)** → `references/ux-share.md` — 보내는 방법마다 쓰임이 조금씩 달라요.
+  - OS 공유 / Native share sheet
+  - 전달 / Forward
+  - 보내기 / Send to friends
+  - 링크 복사 / Copy link
+  - 리포스트 / Repost
+  - 공유 시트 / Custom share sheet
+- **제스처 (Gestures)** → `references/ux-gesture.md` — 손가락 하나로 할 수 있는 동작들의 이름이에요.
+  - 탭 / Tap
+  - 길게 누르기 / Long press
+  - 스와이프 / Swipe
+  - 밀어서 삭제 / Swipe to delete
+  - 드래그 / Drag to reorder
+  - 핀치 / Pinch to zoom
+  - 두 번 탭 / Double tap
+  - 당겨서 새로고침 / Pull to refresh
+  - 가장자리 스와이프 / Edge swipe back
+
+### 상태와 피드백
+
+- **화면 상태 (Screen states)** → `references/ux-screen-state.md` — 한 화면에도 여러 상태가 있어요. 빠뜨리기 쉬운 상태까지 챙겨 보세요.
+  - 처음 열 때 / First launch / Onboarding
+  - 불러오는 중 / Loading state
+  - 일부만 불러옴 / Partial state
+  - 비어 있음 / Empty state
+  - 오류 / Error state
+  - 인터넷 끊김 / Offline banner
+  - 권한 없음 / No permission (403)
+  - 성공 / Success state
+  - 업데이트 필요 / Force update
+- **빈 화면 (Empty states)** → `references/ux-empty.md` — 비어 있는 화면도 다음 행동을 안내할 수 있어요.
+  - 첫 사용 / First use
+  - 검색 결과 없음 / No search results
+  - 필터 결과 없음 / No filter results
+  - 오프라인 / Offline empty state
+  - 권한 필요 / Permission needed
+  - 모두 완료 / All done / Inbox zero
+  - 삭제 직후 / Just deleted (undo)
+  - 오류 화면 / Error page (404 / 500)
+  - 잠김 / Locked / Paywall
+- **로딩 패턴 (Loading)** → `references/ux-loading.md` — 기다림을 덜 지루하게 만드는 방법들이에요.
+  - 스피너 / Spinner
+  - 스켈레톤 / Skeleton screen
+  - 진행바 / Progress bar
+  - 진행 링 / Progress ring
+  - 단계 표시 / Step text loading
+  - 블러업 / Blur-up image
+  - 낙관적 UI / Optimistic UI
+  - 스트리밍 텍스트 / Streaming text
+  - 로딩 버튼 / Loading button
+- **진행 상황 (Progress)** → `references/ux-progress.md` — 얼마나 남았는지 보여주면 끝까지 가요.
+  - 단계 표시 / Stepper
+  - 프로그레스 바 / Progress bar
+  - 원형 진행 / Circular progress
+  - 타임라인 / Order tracking timeline
+  - 체크리스트 / Onboarding checklist
+  - 페이지 점 / Page dots
+  - 퍼센트 숫자 / Percent counter
+  - 남은 시간 / Time remaining
+  - 완료 표시 / Completed mark
+- **알림과 피드백 (Feedback)** → `references/ux-feedback.md` — 말을 거는 방법도 내용의 무게에 따라 크기가 달라요.
+  - 토스트 / Toast
+  - 스낵바 / Snackbar with undo
+  - 배너 / Dismissible banner
+  - 모달 / Modal dialog
+  - 바텀시트 / Bottom sheet
+  - 인라인 오류 / Inline validation error
+  - 툴팁 / Tooltip
+  - 코치마크 / Coach mark
+  - 뱃지 / Badge
+- **완료 (Completion)** → `references/ux-complete.md` — 끝났다는 걸 분명하게, 때로는 축하하듯 알려주세요.
+  - 체크 그리기 / Check draw
+  - 할 일 줄긋기 / Todo strike-through
+  - 버튼 모핑 / Button morph
+  - 진행률 완료 / Progress to complete
+  - 보냄 애니메이션 / Sent animation
+  - 스탬프 / Stamp
+  - 배지 획득 / Badge earned
+  - 컨페티 / Confetti
+  - 완료 화면 / Success screen
+
+### 모션
+
+- **움직임 곡선 (Easing)** → `references/ux-easing.md` — 같은 움직임도 속도 곡선에 따라 느낌이 달라져요.
+  - 이즈 인 / Ease-in
+  - 이즈 아웃 / Ease-out
+  - 스프링 / Spring
+  - 바운스 / Bounce
+  - 순차 등장 / Stagger
+  - 페이드 / Fade
+  - 슬라이드 / Slide
+  - 확대 전환 / Scale / Zoom transition
+  - 공유 요소 전환 / Shared element transition
+- **화면 전환 (Transitions)** → `references/ux-transition.md` — 화면이 바뀔 때 어디서 와서 어디로 가는지 보여주세요.
+  - 푸시 / Push
+  - 모달 등장 / Modal present
+  - 페이드 스루 / Fade through
+  - 공유 요소 / Shared element
+  - 카드 확장 / Card expand
+  - 줌 / Zoom
+  - 순차 등장 / Staggered entrance
+  - 탭 전환 / Tab switch
+  - 시트 확장 / Sheet expand
+- **텍스트 등장 (Text motion)** → `references/ux-text-motion.md` — 글자가 나타나는 방식에도 이름이 있어요.
+  - 타이핑 / Typewriter
+  - 페이드 업 / Fade up
+  - 글자 순차 등장 / Per-letter stagger
+  - 카운트 업 / Count up
+  - 스크램블 / Scramble / Decode
+  - 마스크 리빌 / Mask reveal
+  - 하이라이트 / Marker highlight
+  - 단어 교체 / Rotating word
+  - 블러 인 / Blur in
+- **스크롤 움직임 (Scroll motion)** → `references/ux-scroll-motion.md` — 스크롤만 내려도 이야기가 펼쳐지게 만들 수 있어요.
+  - 페이드업 / Fade up on scroll
+  - 패럴랙스 / Parallax
+  - 스티키 헤더 / Shrinking sticky header
+  - 가로 스크롤 / Horizontal scroll (pinned)
+  - 스케일 인 / Scale in on scroll
+  - 텍스트 리빌 / Text reveal on scroll
+  - 스태거 / Stagger on scroll
+  - 진행 바 / Scroll progress bar
+  - 무한 스크롤 / Infinite scroll
+- **다양한 모션 (Micro-interactions)** → `references/ux-micro.md` — 작은 움직임이 쓰는 맛을 만들어요.
+  - 스피너 / Spinner
+  - 스켈레톤 / Skeleton
+  - 시머 / Shimmer
+  - 펄스 / Pulse
+  - 당겨서 새로고침 / Pull to refresh
+  - 무한 스크롤 / Infinite scroll
+  - 타이핑 인디케이터 / Typing indicator
+  - 점 로딩 / Dot loader
+  - 페이지 인디케이터 / Page indicator
+  - 알림 뱃지 / Notification badge
+  - 닷 / Status dot
+  - 라이브 뱃지 / LIVE badge
+  - 진행 바 / Progress bar
+  - 무한 진행 / Indeterminate progress
+  - 단계 표기 / Step indicator
+  - 원형 진행 / Circular progress
+  - 스크롤 진행바 / Scroll progress
+  - 버튼 로딩 / Button loading
+  - 체크 그리기 / Check draw
+  - 체크박스 / Animated checkbox
+  - 컨페티 / Confetti burst
+  - 토스트 / Toast
+  - 스낵바 / Snackbar
+  - 흔들기 / Shake
+  - 좋아요 버튼 / Like button
+  - 더블 탭 좋아요 / Double-tap like
+  - 북마크 / Bookmark fill
+  - 별점 / Star rating
+  - 숫자 롤링 / Rolling number
+  - 찜 버튼 / Wishlist heart
+  - 스위치 / Switch
+  - 세그먼트 / Segmented control
+  - 라디오 / Radio button
+  - 칩 / Choice chip
+  - 탭 인디케이터 / Tab indicator
+  - 스테퍼 / Stepper
+
+### 심리
+
+- **편향과 심리 유도 (Cognitive biases)** → `references/ux-psychology.md` — 사람의 판단은 생각보다 예측 가능해요. 알고 쓰되, 속이지는 마세요.
+  - 앵커링 / Anchoring effect
+  - 손실 회피 / Loss aversion
+  - 기본값 효과 / Default effect
+  - 사회적 증거 / Social proof
+  - 희소성 / Scarcity
+  - 프레이밍 / Framing effect
+  - 선택 과부하 / Choice overload
+  - 피크엔드 법칙 / Peak-end rule
+  - 자이가르닉 효과 / Zeigarnik effect
+## SAMPLE — 바로 쓰는 조합
+
+- **SAMPLE (Samples)** → `references/sample-sample.md` — 사내 업무용 웹앱에 가볍게 붙여 쓸 수 있는 작은 UI·UX 조합이에요. 프롬프트 하나로 바로 만들 수 있어요.
+  - 승인 요청 카드 / Approval request card
+  - 상태 필터 목록 / Filterable list
+  - 일괄 선택 액션 바 / Bulk action bar
+  - 지표 요약 카드 / KPI summary cards
+  - 상태 변경 드롭다운 / Status dropdown
+  - 파일 업로드 영역 / File upload dropzone
+  - 저장 안 된 변경 알림 / Unsaved changes bar
+  - 빈 목록과 첫 행동 / Empty state with CTA
+  - 검색 자동완성 / Search autocomplete
+  - 단계별 신청 폼 / Multi-step form
+  - 칸반 보드 / Kanban board
+  - 기간 필터 차트 / Date range chart
+  - 인라인 편집 / Inline edit
+  - 링크 복사 / Copy link field

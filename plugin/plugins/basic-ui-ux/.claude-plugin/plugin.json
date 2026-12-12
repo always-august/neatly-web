@@ -1,0 +1,19 @@
+{
+  "name": "basic-ui-ux",
+  "version": "0.1.0",
+  "description": "UI UX 가이드 '예쁘게만들어줘'의 패턴 317개로 모호한 화면 요청을 패턴 이름과 구현 기준으로 바꿔요. 업무용 웹앱을 바이브코딩할 때 써요.",
+  "author": {
+    "name": "always-august",
+    "url": "https://github.com/always-august"
+  },
+  "keywords": [
+    "ui",
+    "ux",
+    "design-patterns",
+    "vibe-coding",
+    "internal-tools",
+    "korean"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/always-august/neatly-web"
+}

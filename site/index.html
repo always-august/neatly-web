@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예쁘게만들어줘</title>
+<meta name="description" content="바이브코딩으로 업무용 웹앱을 만들 때 참고하는 UI UX 가이드. 마우스를 올려 체험하고 프롬프트를 복사하세요.">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:image" content="assets/logo-glass.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="styles.css?v=51">
+</head>
+<body>
+<header class="site-top">
+  <a href="#/" class="brand" aria-label="홈으로"><img src="assets/logo-dark.png" alt=""><span>예쁘게만들어줘</span></a>
+  <nav class="gnb">
+    <a href="#/ui" data-side="ui">UI</a>
+    <a href="#/ux" data-side="ux">UX</a>
+    <a href="#/sample" data-side="sample">SAMPLE</a>
+    <a href="#/sites" data-side="sites">REFERENCE</a>
+    <a href="#/skill" data-side="skill">Skill.md</a>
+  </nav>
+  <label class="search">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="search" placeholder="검색" aria-label="패턴 이름 검색">
+    <kbd>⌘ K</kbd>
+  </label>
+  <button class="menu-btn" type="button" aria-label="메뉴 열기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="site-side" id="side"></aside>
+  <main class="site-main" id="main"></main>
+</div>
+<div class="site-scrim"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/skill-md.js?v=1"></script>
+<script src="app.js?v=51"></script>
+<script src="data/ui-basics.js?v=51"></script>
+<script src="data/ui-components.js?v=51"></script>
+<script src="data/info-flow.js?v=51"></script>
+<script src="data/states.js?v=51"></script>
+<script src="data/motion.js?v=51"></script>
+<script src="data/micro.js?v=51"></script>
+<script src="data/notice.js?v=51"></script>
+<script src="data/sample.js?v=51"></script>
+<script>UX.start();</script>
+</body>
+</html>
